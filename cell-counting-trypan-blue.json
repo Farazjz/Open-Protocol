@@ -1,0 +1,48 @@
+{
+  "id": "cell-counting-trypan-blue",
+  "name": "Cell Counting with Trypan Blue (Hemocytometer)",
+  "steps": [
+    {
+      "id": "cnt-01",
+      "title": "Mix the cell suspension",
+      "detail": "Gently pipette the cell suspension up and down until it is homogeneous. Clumps make counts unreliable, so break them without shearing the cells.",
+      "seconds": 30
+    },
+    {
+      "id": "cnt-02",
+      "title": "Stain with trypan blue",
+      "detail": "Mix 10 microlitres of cell suspension with 10 microlitres of 0.4 percent trypan blue in a microcentrifuge tube. This gives a 1 to 2 dilution.",
+      "seconds": 30
+    },
+    {
+      "id": "cnt-03",
+      "title": "Incubate briefly",
+      "detail": "Let the mixture stand at room temperature for 1 to 2 minutes. Do not exceed 3 minutes, because healthy cells also start to take up the dye and viability will read falsely low.",
+      "seconds": 90
+    },
+    {
+      "id": "cnt-04",
+      "title": "Load the hemocytometer",
+      "detail": "Clean the hemocytometer chamber and coverslip with 70 percent ethanol, then load 10 microlitres of the stained suspension under the coverslip by capillary action. Do not overfill the chamber.",
+      "seconds": 40
+    },
+    {
+      "id": "cnt-05",
+      "title": "Count the cells",
+      "detail": "Count live clear cells and dead blue cells in the four 1 square millimetre corner squares under the microscope. Aim for 20 to 100 cells per square; if you count more, dilute the suspension and start over.",
+      "seconds": 180
+    },
+    {
+      "id": "cnt-06",
+      "title": "Calculate density & viability",
+      "detail": "Cells per millilitre equals the average count per corner square times the dilution factor times ten to the four. Viability equals live cells divided by total cells times 100 percent. Record both values in your notebook.",
+      "seconds": 120
+    },
+    {
+      "id": "cnt-07",
+      "title": "Adjust the density",
+      "detail": "Add medium or cells to reach the target seeding density, then proceed with seeding, passaging or the next experiment. Clean the hemocytometer with water and 70 percent ethanol when finished.",
+      "seconds": 120
+    }
+  ]
+}

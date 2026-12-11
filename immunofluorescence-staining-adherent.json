@@ -1,0 +1,78 @@
+{
+  "id": "immunofluorescence-staining-adherent",
+  "name": "Immunofluorescence Staining (Adherent Cells)",
+  "steps": [
+    {
+      "id": "if-01",
+      "title": "Rinse with PBS",
+      "detail": "Aspirate the growth medium and rinse the coverslips once with warm PBS to remove serum proteins. Never let the cells dry out during the whole staining procedure.",
+      "seconds": 40
+    },
+    {
+      "id": "if-02",
+      "title": "Fix with paraformaldehyde",
+      "detail": "Cover the cells with 4 percent paraformaldehyde in PBS and incubate for 10 minutes at room temperature. Handle paraformaldehyde in the fume hood and collect it as hazardous waste.",
+      "seconds": 600
+    },
+    {
+      "id": "if-03",
+      "title": "Wash after fixation",
+      "detail": "Wash three times with PBS, 5 minutes each, at room temperature with gentle rocking.",
+      "seconds": 900
+    },
+    {
+      "id": "if-04",
+      "title": "Permeabilize",
+      "detail": "Cover the cells with 0.1 percent Triton X-100 in PBS for 10 minutes. Skip this step if your antibody targets an extracellular or membrane epitope.",
+      "seconds": 600
+    },
+    {
+      "id": "if-05",
+      "title": "Wash after permeabilization",
+      "detail": "Wash three times with PBS, 5 minutes each.",
+      "seconds": 900
+    },
+    {
+      "id": "if-06",
+      "title": "Block non-specific binding",
+      "detail": "Incubate with blocking buffer, 5 percent BSA or 5 percent normal serum from the host of the secondary antibody, in PBS with 0.1 percent Tween 20, for 1 hour at room temperature.",
+      "seconds": 3600
+    },
+    {
+      "id": "if-07",
+      "title": "Incubate primary antibody",
+      "detail": "Dilute the primary antibody in blocking buffer and incubate for 1 hour at room temperature. For a stronger signal incubate overnight at 4 degrees instead, and start this protocol at that time.",
+      "seconds": 3600
+    },
+    {
+      "id": "if-08",
+      "title": "Wash after primary antibody",
+      "detail": "Wash three times with PBS, 5 minutes each. From this step on, keep the samples protected from bright light.",
+      "seconds": 900
+    },
+    {
+      "id": "if-09",
+      "title": "Incubate secondary antibody",
+      "detail": "Dilute the fluorophore conjugated secondary antibody in blocking buffer, keep the plate wrapped in foil or in the dark, and incubate for 1 hour at room temperature.",
+      "seconds": 3600
+    },
+    {
+      "id": "if-10",
+      "title": "Wash after secondary antibody",
+      "detail": "Wash three times with PBS, 5 minutes each, in the dark. Minimizing light exposure protects the fluorescence signal.",
+      "seconds": 900
+    },
+    {
+      "id": "if-11",
+      "title": "Counterstain nuclei",
+      "detail": "Incubate with DAPI, about 1 microgram per millilitre in PBS, for 5 minutes.",
+      "seconds": 300
+    },
+    {
+      "id": "if-12",
+      "title": "Mount the coverslips",
+      "detail": "Wash once more with PBS. Mount each coverslip cells down on a glass slide with antifade mounting medium, seal the edges and protect from light until imaging.",
+      "seconds": 120
+    }
+  ]
+}

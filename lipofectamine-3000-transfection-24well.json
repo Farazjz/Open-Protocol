@@ -1,0 +1,54 @@
+{
+  "id": "lipofectamine-3000-transfection-24well",
+  "name": "Lipofectamine 3000 Transfection (24-well)",
+  "steps": [
+    {
+      "id": "lipo-01",
+      "title": "Check confluency",
+      "detail": "Verify the cells are 70 to 90 percent confluent and healthy; ideally plate them the day before so they divide actively during transfection. Replace the medium with 450 microlitres of fresh antibiotic-free complete medium per well if needed.",
+      "seconds": 120
+    },
+    {
+      "id": "lipo-02",
+      "title": "Bring reagents to room temperature",
+      "detail": "Take Opti-MEM, plasmid DNA, Lipofectamine 3000 reagent and P3000 reagent out of storage. Let them equilibrate at room temperature for about 10 minutes and gently flick the DNA tube to mix it.",
+      "seconds": 600
+    },
+    {
+      "id": "lipo-03",
+      "title": "Prepare tube 1 with Lipofectamine",
+      "detail": "Per well, dilute 1.5 microlitres of Lipofectamine 3000 reagent in 25 microlitres of Opti-MEM in a sterile tube and mix gently. Do not vortex the reagent.",
+      "seconds": 40
+    },
+    {
+      "id": "lipo-04",
+      "title": "Incubate tube 1 for 5 minutes",
+      "detail": "Let the diluted Lipofectamine 3000 stand at room temperature for 5 minutes before combining it with the DNA.",
+      "seconds": 300
+    },
+    {
+      "id": "lipo-05",
+      "title": "Prepare tube 2 with DNA",
+      "detail": "In a separate tube, dilute 0.5 micrograms of plasmid DNA in 25 microlitres of Opti-MEM, then add 1 microlitre of P3000 reagent and mix gently.",
+      "seconds": 40
+    },
+    {
+      "id": "lipo-06",
+      "title": "Combine & incubate complexes",
+      "detail": "Mix tube 1 and tube 2 together, one to one, and incubate at room temperature for 10 to 15 minutes so lipid DNA complexes can form. Do not exceed 15 minutes.",
+      "seconds": 780
+    },
+    {
+      "id": "lipo-07",
+      "title": "Add complexes to the cells",
+      "detail": "Add the complexes drop wise onto each well containing medium and rock the plate gently front to back and side to side to distribute them evenly. The final volume per well is about 500 microlitres.",
+      "seconds": 60
+    },
+    {
+      "id": "lipo-08",
+      "title": "Return to incubator",
+      "detail": "Return the plate to the 37 degree incubator with 5 percent CO2. Replace the medium after 4 to 6 hours if the reagent is toxic for your cell line, otherwise change it the next day. Check knockdown or expression after 24 to 48 hours and record the setup in your notebook.",
+      "seconds": 40
+    }
+  ]
+}

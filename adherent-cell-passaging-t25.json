@@ -1,0 +1,72 @@
+{
+  "id": "adherent-cell-passaging-t25",
+  "name": "Adherent Cell Passaging (T25)",
+  "steps": [
+    {
+      "id": "acp-01",
+      "title": "Warm up & prepare",
+      "detail": "Warm complete growth medium and PBS in the 37 degree water bath for about 15 minutes. Turn on the biosafety cabinet UV lamp for 15 minutes, then switch it off and wipe every surface with 70 percent ethanol.",
+      "seconds": 900
+    },
+    {
+      "id": "acp-02",
+      "title": "Check cells under the microscope",
+      "detail": "Confirm the cells are 70 to 90 percent confluent and look healthy. Watch for contamination, unusual morphology or gaps in the monolayer, and record the confluency and passage number in your notebook.",
+      "seconds": 240
+    },
+    {
+      "id": "acp-03",
+      "title": "Aspirate the old medium",
+      "detail": "Aspirate the spent medium from the flask. Work quickly so the monolayer does not dry out.",
+      "seconds": 30
+    },
+    {
+      "id": "acp-04",
+      "title": "Wash with PBS",
+      "detail": "Add 3 millilitres of PBS, rock the flask gently to rinse the monolayer, then aspirate. Washing removes serum proteins that would otherwise inhibit trypsin.",
+      "seconds": 40
+    },
+    {
+      "id": "acp-05",
+      "title": "Add detachment reagent",
+      "detail": "Add 2 millilitres of TrypLE Express or 0.25 percent trypsin EDTA. Rock the flask so the entire monolayer is covered.",
+      "seconds": 40
+    },
+    {
+      "id": "acp-06",
+      "title": "Incubate until cells detach",
+      "detail": "Return the flask to the 37 degree incubator. After 5 minutes check under the microscope: cells should round up and detach when you tap the flask gently. Do not over trypsinize.",
+      "seconds": 300
+    },
+    {
+      "id": "acp-07",
+      "title": "Neutralize with medium",
+      "detail": "Add 5 millilitres of complete medium to stop the detachment reagent, then pipette up and down several times until you have a single cell suspension with no visible clumps.",
+      "seconds": 40
+    },
+    {
+      "id": "acp-08",
+      "title": "Spin down the cells",
+      "detail": "Transfer the suspension to a 15 millilitre tube and centrifuge at 200 times g for 5 minutes at room temperature.",
+      "seconds": 300
+    },
+    {
+      "id": "acp-09",
+      "title": "Resuspend and count",
+      "detail": "Aspirate the supernatant and resuspend the pellet in 2 millilitres of fresh medium. Take a small aliquot and count the cells to determine density and viability.",
+      "seconds": 300
+    },
+    {
+      "id": "acp-10",
+      "title": "Seed the new flask",
+      "detail": "Seed a new T25 flask at the desired density, typically 1 to 2 times ten to the five cells per millilitre, and top up to 5 millilitres with complete medium.",
+      "seconds": 240
+    },
+    {
+      "id": "acp-11",
+      "title": "Label & return to incubator",
+      "detail": "Label the flask with cell line, passage number and today's date. Lay it flat in the 37 degree incubator with 5 percent CO2, then clean the hood.",
+      "seconds": 60
+    }
+  ]
+}

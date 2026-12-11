@@ -1,0 +1,54 @@
+{
+  "id": "thawing-cryopreserved-cells",
+  "name": "Thawing Cryopreserved Cells (Vial Recovery)",
+  "steps": [
+    {
+      "id": "thaw-01",
+      "title": "Warm the medium",
+      "detail": "Place a 15 millilitre tube with 9 millilitres of complete medium in the 37 degree water bath and keep 1 millilitre of warm medium for later. Have 70 percent ethanol and sterile pipettes ready in the hood.",
+      "seconds": 600
+    },
+    {
+      "id": "thaw-02",
+      "title": "Retrieve the frozen vial",
+      "detail": "Take the cryovial out of liquid nitrogen storage wearing cryo gloves and a face shield. Move quickly; the vial must go straight from storage to the water bath.",
+      "seconds": 40
+    },
+    {
+      "id": "thaw-03",
+      "title": "Thaw the vial",
+      "detail": "Thaw the vial in the 37 degree water bath with gentle swirling until only a small ice crystal remains, about 1 to 2 minutes. Slow thawing lets DMSO damage the cells, so do not rush this step but do not walk away either.",
+      "seconds": 90
+    },
+    {
+      "id": "thaw-04",
+      "title": "Dilute the cells",
+      "detail": "Wipe the vial with 70 percent ethanol and open it in the hood. Transfer the cells drop by drop into the 9 millilitres of warm medium, adding slowly so osmotic shock does not lyse the cells.",
+      "seconds": 60
+    },
+    {
+      "id": "thaw-05",
+      "title": "Spin out the DMSO",
+      "detail": "Centrifuge at 200 times g for 5 minutes at room temperature to pellet the cells and wash away the freezing medium containing DMSO.",
+      "seconds": 300
+    },
+    {
+      "id": "thaw-06",
+      "title": "Resuspend the pellet",
+      "detail": "Aspirate the supernatant completely and gently resuspend the pellet in 1 millilitre of fresh complete medium. Avoid harsh pipetting, the cells are fragile after thawing.",
+      "seconds": 60
+    },
+    {
+      "id": "thaw-07",
+      "title": "Seed the flask",
+      "detail": "Transfer the suspension into a T25 flask with 4 millilitres of complete medium and rock gently to distribute the cells evenly across the growing surface.",
+      "seconds": 60
+    },
+    {
+      "id": "thaw-08",
+      "title": "Label & incubate",
+      "detail": "Label the flask with cell line, passage number and today's date, then place it flat in the 37 degree incubator with 5 percent CO2. After 24 hours replace the medium with fresh pre-warmed medium to remove dead cells and residual DMSO, and record the recovery in your notebook.",
+      "seconds": 60
+    }
+  ]
+}
