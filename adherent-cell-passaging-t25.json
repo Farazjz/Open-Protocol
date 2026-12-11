@@ -1,6 +1,19 @@
 {
   "id": "adherent-cell-passaging-t25",
   "name": "Adherent Cell Passaging (T25)",
+  "materials": [
+    "T25 flask of adherent cells (70-90% confluent)",
+    "Complete growth medium, warmed to 37 C",
+    "PBS, warmed to 37 C",
+    "Trypsin-EDTA (0.25%), warmed to 37 C",
+    "70% ethanol and lint-free wipes",
+    "Serological pipettes (5 ml, 10 ml) and pipette controller",
+    "Biosafety cabinet, cleaned and ready",
+    "Inverted microscope",
+    "15 ml conical tubes",
+    "Cell culture incubator (37 C, 5% CO2)",
+    "Notebook or lab software for recording confluency"
+  ],
   "steps": [
     {
       "id": "acp-01",

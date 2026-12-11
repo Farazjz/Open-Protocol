@@ -1,6 +1,18 @@
 {
   "id": "lipofectamine-3000-transfection-24well",
   "name": "Lipofectamine 3000 Transfection (24-well)",
+  "materials": [
+    "Cells plated the day before at the right density",
+    "Antibiotic-free complete medium, warmed to 37 C",
+    "Opti-MEM or equivalent reduced-serum medium",
+    "Lipofectamine 3000 reagent",
+    "DNA plasmid, endotoxin-free",
+    "Plus Reagent (if recommended for your construct)",
+    "Sterile microcentrifuge tubes",
+    "Pipettes and sterile tips (10 ul, 200 ul, 1000 ul)",
+    "24-well plate layout plan with well labels",
+    "CO2 incubator at 37 C"
+  ],
   "steps": [
     {
       "id": "lipo-01",

@@ -1,6 +1,16 @@
 {
   "id": "cell-counting-trypan-blue",
   "name": "Cell Counting with Trypan Blue (Hemocytometer)",
+  "materials": [
+    "Cell suspension in PBS or medium",
+    "Trypan blue stain (0.4%)",
+    "Hemocytometer (Neubauer chamber)",
+    "Coverslips for the hemocytometer",
+    "10 ul pipette and sterile tips",
+    "Microscope with 10x objective",
+    "Cell counter app or tally counter",
+    "70% ethanol and wipes for cleaning the chamber"
+  ],
   "steps": [
     {
       "id": "cnt-01",

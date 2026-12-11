@@ -1,6 +1,20 @@
 {
   "id": "immunofluorescence-staining-adherent",
   "name": "Immunofluorescence Staining (Adherent Cells)",
+  "materials": [
+    "Cells on coverslips or in chamber slides",
+    "4% paraformaldehyde (PFA), fresh or thawed",
+    "PBS for washes",
+    "Permeabilization buffer (e.g. 0.1-0.3% Triton X-100 in PBS)",
+    "Blocking buffer (5% BSA or normal serum in PBS-T)",
+    "Primary antibodies, diluted to working concentration",
+    "Fluorophore-conjugated secondary antibodies",
+    "Mounting medium with DAPI",
+    "Damp chamber or humidified box for incubations",
+    "Forceps and coverslip rack",
+    "Aluminum foil or light-tight box for protected incubations",
+    "Fluorescence microscope with the right filter sets"
+  ],
   "steps": [
     {
       "id": "if-01",

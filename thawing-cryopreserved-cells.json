@@ -1,6 +1,18 @@
 {
   "id": "thawing-cryopreserved-cells",
   "name": "Thawing Cryopreserved Cells (Vial Recovery)",
+  "materials": [
+    "Cryovial of frozen cells from liquid nitrogen storage",
+    "Complete growth medium, warmed to 37 C",
+    "Culture vessel (flask or dish) labeled and ready",
+    "37 C water bath with floating rack",
+    "70% ethanol and wipes",
+    "15 ml conical tube",
+    "Centrifuge (room temperature, 300 g bucket ready)",
+    "Serological pipettes and pipette controller",
+    "CO2 incubator (37 C, 5% CO2)",
+    "Inverted microscope"
+  ],
   "steps": [
     {
       "id": "thaw-01",
