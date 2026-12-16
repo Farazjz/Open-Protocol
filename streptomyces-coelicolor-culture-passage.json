@@ -1,0 +1,98 @@
+{
+  "id": "streptomyces-coelicolor-culture-passage",
+  "name": "Streptomyces coelicolor Culture & Spore Maintenance (MS)",
+  "materials": [
+    "Streptomyces coelicolor A3(2), commonly the plasmid-free derivative M145; BSL-1 soil organism and standard actinomycete model",
+    "Mannitol soya flour agar, called MS: 20 grams soya flour, 20 grams mannitol and 20 grams agar made up to 1 litre with tap water; alternatives are R2YE or oatmeal agar",
+    "YEME broth with sucrose, or tryptic soy broth, for liquid mycelial cultures",
+    "Sterile water for spore harvesting",
+    "Sterile glass beads and a vortex for breaking spore chains",
+    "Sterile cotton wool or cheesecloth in a syringe for filtering mycelium",
+    "50 millilitre centrifuge tubes and a centrifuge that reaches 2,000 to 3,000 times g",
+    "30 degree incubator, and a 30 degree shaker at about 250 rpm for liquid cultures",
+    "Counting chamber or serial dilution plating supplies to estimate spore titer",
+    "Sterile 40 percent glycerol for a 20 percent final spore stock",
+    "Cryovials, and minus 20 and minus 80 freezers",
+    "Lab notebook or software for strain, date and spore batch records"
+  ],
+  "steps": [
+    {
+      "id": "sco-01",
+      "title": "Understand the Streptomyces life cycle",
+      "detail": "Streptomyces coelicolor grows as branching substrate mycelium, then raises white aerial mycelium that differentiates into chains of grey spores. Always work from spore stocks and never serially passage mycelium, because repeated mycelial transfer selects mutants and can silently destroy antibiotic production. This is a BSL-1 organism.",
+      "seconds": 300
+    },
+    {
+      "id": "sco-02",
+      "title": "Prepare MS agar plates",
+      "detail": "MS agar is 20 grams of soya flour, 20 grams of mannitol and 20 grams of agar per litre of tap water, autoclaved and poured thick. MS is the standard sporulation medium for S. coelicolor and S. lividans; R2YE or oatmeal agar are alternatives.",
+      "seconds": 300
+    },
+    {
+      "id": "sco-03",
+      "title": "Revive the strain from a spore stock",
+      "detail": "Spread 10 to 100 microlitres of a spore suspension over an MS plate, or streak it with a sterile loop, and incubate at 30 degrees. Spore suspensions are also your inoculum for every future culture.",
+      "seconds": 240
+    },
+    {
+      "id": "sco-04",
+      "title": "Incubate until sporulation",
+      "detail": "Keep the plate at 30 degrees for 5 to 7 days. White aerial mycelium appears by about day two, then the surface turns grey as spores mature. Blue actinorhodin and red prodigiosin pigments often diffuse into the agar around mature colonies.",
+      "seconds": 0
+    },
+    {
+      "id": "sco-05",
+      "title": "Check sporulation before harvesting",
+      "detail": "A good plate looks grey and powdery with mature spores. If unsure, a wet mount shows long chains of spores under the microscope. Only harvest fully sporulated plates.",
+      "seconds": 180
+    },
+    {
+      "id": "sco-06",
+      "title": "Harvest the spores",
+      "detail": "Add 5 to 10 millilitres of sterile water to the plate and gently scrape the surface with a sterile spreader or loop to release the spores, then transfer the suspension into a 50 millilitre tube.",
+      "seconds": 300
+    },
+    {
+      "id": "sco-07",
+      "title": "Break spore chains and filter",
+      "detail": "Vortex the suspension, optionally with a few sterile glass beads, to break up spore chains. Then filter through sterile cotton wool or cheesecloth in a syringe to remove mycelial fragments.",
+      "seconds": 300
+    },
+    {
+      "id": "sco-08",
+      "title": "Pellet and resuspend the spores",
+      "detail": "Centrifuge at 2,000 to 3,000 times g for 10 minutes, discard the supernatant, and resuspend the spore pellet in 1 to 2 millilitres of sterile water.",
+      "seconds": 600
+    },
+    {
+      "id": "sco-09",
+      "title": "Estimate the spore titer",
+      "detail": "Count spores on a counting chamber, or estimate by plating serial dilutions on MS agar. Aim for a concentrated suspension of around 10 to the ninth to 10 to the tenth spores per millilitre.",
+      "seconds": 300
+    },
+    {
+      "id": "sco-10",
+      "title": "Make the spore glycerol stock",
+      "detail": "Mix the spore suspension with an equal volume of sterile 40 percent glycerol, giving 20 percent final, aliquot into cryovials, and label strain, date and spore batch.",
+      "seconds": 240
+    },
+    {
+      "id": "sco-11",
+      "title": "Store the spore stock",
+      "detail": "Spore stocks in 20 percent glycerol stay viable for years at minus 20, and even longer at minus 80. Aliquot small volumes so you avoid repeated freeze thaw cycles.",
+      "seconds": 120
+    },
+    {
+      "id": "sco-12",
+      "title": "Start liquid cultures from spores",
+      "detail": "For mycelium or secondary metabolite work, inoculate YEME or tryptic soy broth with spores from the stock, around 10 to the sixth spores per millilitre of medium, and grow at 30 degrees with vigorous shaking for 1 to 3 days. YEME contains sucrose, which keeps the mycelium dispersed.",
+      "seconds": 240
+    },
+    {
+      "id": "sco-13",
+      "title": "Never passage mycelium serially",
+      "detail": "For each new experiment, go back to the spore stock. Repeated transfer of mycelium selects variants and destabilises plasmids and antibiotic production, so spore-based maintenance is the core of Streptomyces practice.",
+      "seconds": 180
+    }
+  ]
+}
