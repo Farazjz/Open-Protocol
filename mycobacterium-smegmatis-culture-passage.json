@@ -1,0 +1,98 @@
+{
+  "id": "mycobacterium-smegmatis-culture-passage",
+  "name": "Mycobacterium smegmatis mc2 155 Culture & Passage (7H9)",
+  "materials": [
+    "Mycobacterium smegmatis mc2 155, ATCC 700084, the standard non-pathogenic fast-growing surrogate for the M. tuberculosis complex; BSL-1 at ATCC, though some institutions handle it at BSL-2, so check local rules",
+    "Middlebrook 7H9 broth supplemented with 0.2 percent glycerol, 0.05 percent Tween 80 and 10 percent OADC enrichment; ADS enrichment also works; LB broth is an acceptable alternative for many experiments",
+    "Middlebrook 7H10 agar with OADC, or LB agar plates",
+    "37 degree incubator with shaking at 170 to 200 rpm",
+    "50 millilitre tubes for 5 millilitre cultures, to allow aeration while limiting aerosols",
+    "Sterile PBS or saline with 0.05 percent Tween 80 for washing",
+    "Sterile glass beads and a vortex, or 25 to 26 gauge needles, to disperse clumps",
+    "Spectrophotometer for OD 600 readings against a medium blank",
+    "Centrifuge that reaches 3,000 to 4,000 times g",
+    "Sterile 80 percent glycerol",
+    "Cryovials and a minus 80 freezer",
+    "Lab notebook or software for strain, date and passage records"
+  ],
+  "steps": [
+    {
+      "id": "msm-01",
+      "title": "Plan for slow growth and clumping",
+      "detail": "Mycobacterium smegmatis mc2 155 is the fast, non-pathogenic stand-in for M. tuberculosis. It doubles every 3 to 4 hours, so plan 2 to 3 days for liquid cultures. It clumps heavily, and 0.05 percent Tween 80 in the medium keeps cells dispersed and experiments reproducible.",
+      "seconds": 300
+    },
+    {
+      "id": "msm-02",
+      "title": "Prepare the medium",
+      "detail": "Standard medium is Middlebrook 7H9 broth with 0.2 percent glycerol, 0.05 percent Tween 80 and 10 percent OADC enrichment. For plates use 7H10 with OADC, or LB agar, which mc2 155 also accepts.",
+      "seconds": 300
+    },
+    {
+      "id": "msm-03",
+      "title": "Revive from the frozen stock",
+      "detail": "Scrape from the frozen surface of the glycerol stock and streak onto 7H10 OADC or LB agar, without letting the stock thaw. Work with tubes covered whenever possible to contain aerosols.",
+      "seconds": 240
+    },
+    {
+      "id": "msm-04",
+      "title": "Incubate the plate",
+      "detail": "Incubate at 37 degrees. mc2 155 colonies appear in about 3 to 4 days; general ATCC guidance allows up to 7 to 10 days for slower mycobacterial growth. Colonies are dry, cream coloured and slightly rough.",
+      "seconds": 0
+    },
+    {
+      "id": "msm-05",
+      "title": "Confirm purity",
+      "detail": "An acid-fast stain, Ziehl-Neelsen or Kinyoun, should show red acid-fast bacilli. Check colony uniformity before moving into liquid culture.",
+      "seconds": 240
+    },
+    {
+      "id": "msm-06",
+      "title": "Start the liquid culture",
+      "detail": "Pick a well isolated colony into 5 millilitres of 7H9 with Tween and OADC in a 50 millilitre tube, and shake at 37 degrees, 170 to 200 rpm. Larger headspace keeps the culture oxygenated.",
+      "seconds": 240
+    },
+    {
+      "id": "msm-07",
+      "title": "Grow to log phase",
+      "detail": "Log phase takes 1 to 2 days. Passage when the culture reaches OD 600 around 0.5 to 1.0, and do not let cultures overgrow into heavy clumps before the next transfer.",
+      "seconds": 0
+    },
+    {
+      "id": "msm-08",
+      "title": "Passage 1 to 100",
+      "detail": "Vortex the source culture first to break up clumps, then dilute 50 microlitres into 5 millilitres of fresh 7H9 Tween OADC. Label the passage number. Cultures reach log phase again in about a day.",
+      "seconds": 300
+    },
+    {
+      "id": "msm-09",
+      "title": "Disperse clumps before counting or use",
+      "detail": "Before plating, counting or microscopy, vortex with sterile glass beads or pass the culture through a 25 to 26 gauge needle a few times. Consistent dispersion is the key to reproducible mycobacterial numbers.",
+      "seconds": 300
+    },
+    {
+      "id": "msm-10",
+      "title": "Keep passages limited",
+      "detail": "Restart from frozen stocks regularly, and for quantitative work start every culture from a fresh plate. Build your own OD to colony forming unit curve for your strain and instrument.",
+      "seconds": 180
+    },
+    {
+      "id": "msm-11",
+      "title": "Harvest by centrifugation",
+      "detail": "Pellet at 3,000 to 4,000 times g for 10 minutes and wash twice in PBS or saline with 0.05 percent Tween 80 to keep the cells single.",
+      "seconds": 600
+    },
+    {
+      "id": "msm-12",
+      "title": "Make the glycerol stock",
+      "detail": "Mix fresh log phase culture with sterile 80 percent glycerol, for example 0.7 millilitres of culture plus 0.3 millilitres of glycerol solution, roughly 25 percent final. Vortex well.",
+      "seconds": 300
+    },
+    {
+      "id": "msm-13",
+      "title": "Freeze and record",
+      "detail": "Freeze at minus 80 degrees and record strain, date and passage number. Mycobacterial glycerol stocks remain viable for years.",
+      "seconds": 120
+    }
+  ]
+}
