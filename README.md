@@ -17,6 +17,9 @@ choose into your own library — no typing needed.
 | `cell-counting-trypan-blue.json` | Cell Counting with Trypan Blue (Hemocytometer) | 7 | ~10 min |
 | `lipofectamine-3000-transfection-24well.json` | Lipofectamine 3000 Transfection (24-well) | 8 | ~33 min |
 | `immunofluorescence-staining-adherent.json` | Immunofluorescence Staining (Adherent Cells) | 12 | ~4.5 h |
+| `lactobacillus-rhamnosus-gg-culture-passage.json` | Lactobacillus rhamnosus GG Culture & Passage (MRS) | 14 | ~62 min |
+| `lactobacillus-reuteri-culture-passage.json` | Lactobacillus reuteri Culture & Passage (MRS) | 14 | ~62 min |
+| `lactobacillus-crispatus-culture-passage.json` | Lactobacillus crispatus Culture & Passage (MRS + Cysteine) | 14 | ~62 min |
 
 Timed durations cover the hands-on bench work only; steps that say "incubate
 overnight" or "check after 24–48 h" carry that instruction in their notes, not
