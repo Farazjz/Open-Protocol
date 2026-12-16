@@ -1,0 +1,103 @@
+{
+  "id": "lactobacillus-reuteri-culture-passage",
+  "name": "Lactobacillus reuteri Culture & Passage (MRS)",
+  "materials": [
+    "L. reuteri (now Limosilactobacillus reuteri; ATCC 23272 type strain or DSM 17938), BSL-1, glycerol stock or fresh culture",
+    "MRS broth, 5 ml aliquots; for DSM 17938 revival use MRS plus 0.05% L-cysteine HCl",
+    "MRS agar plates",
+    "37 C incubator with 5% CO2, or anaerobic jar with gas sachets",
+    "Sterile PBS or 0.9% saline, ice-cold",
+    "Sterile 40% glycerol in MRS (gives 20% final)",
+    "Sterile inoculation loop and 100 / 1000 microlitre pipette tips",
+    "15 ml conical tubes and a cooled benchtop centrifuge",
+    "Spectrophotometer for OD 600 readings",
+    "Cryovials and a -80 C freezer",
+    "Lab notebook or software for strain, date and passage records"
+  ],
+  "steps": [
+    {
+      "id": "lre-01",
+      "title": "Warm and prepare the medium",
+      "detail": "Warm MRS broth tubes and an MRS plate to 37 degrees. For DSM 17938, revive in MRS with 0.05 percent L-cysteine hydrochloride, 0.5 grams per litre, added after autoclaving. Pre-reduce the tubes overnight if you use an anaerobic chamber. This is a biosafety level 1 strain.",
+      "seconds": 600
+    },
+    {
+      "id": "lre-02",
+      "title": "Thaw the glycerol stock",
+      "detail": "Fetch one vial from the minus 80 freezer and thaw it quickly, about 2 minutes. Never refreeze a thawed vial.",
+      "seconds": 120
+    },
+    {
+      "id": "lre-03",
+      "title": "Inoculate the revival culture",
+      "detail": "Vortex the thawed stock and add 50 microlitres into 5 millilitres of MRS broth, a 1 percent inoculum. Label species, strain, date and passage number.",
+      "seconds": 180
+    },
+    {
+      "id": "lre-04",
+      "title": "Incubate the revival culture",
+      "detail": "Incubate at 37 degrees for 8 to 24 hours. Reuteri is a fast grower; ATCC recommends 5 percent CO2 for the type strain, and anaerobic jars work equally well. Expect dense turbidity overnight, around 1 to 3 times ten to the ninth colony forming units per millilitre.",
+      "seconds": 0
+    },
+    {
+      "id": "lre-05",
+      "title": "Check purity and streak a plate",
+      "detail": "Confirm uniform turbidity with no contamination and a Gram stain showing Gram positive rods. Streak an MRS agar plate for single colonies as a purity check.",
+      "seconds": 300
+    },
+    {
+      "id": "lre-06",
+      "title": "Incubate the streak plate",
+      "detail": "Incubate the plate at 37 degrees in 5 percent CO2 or anaerobically. Colonies appear within 24 to 48 hours; look for one consistent colony type and restreak if you see mixed morphologies.",
+      "seconds": 0
+    },
+    {
+      "id": "lre-07",
+      "title": "Start the working culture",
+      "detail": "Pick one well isolated colony into 5 millilitres of fresh MRS broth and incubate at 37 degrees for 8 to 24 hours. This is passage zero, your working culture.",
+      "seconds": 240
+    },
+    {
+      "id": "lre-08",
+      "title": "Passage 1 to 100",
+      "detail": "Inoculate 50 microlitres of overnight culture into 5 millilitres of fresh pre-warmed MRS, a 1 to 100 dilution. Use the same ratio at any scale, and label every tube with strain, date and passage number.",
+      "seconds": 240
+    },
+    {
+      "id": "lre-09",
+      "title": "Grow to late exponential",
+      "detail": "Incubate 8 to 24 hours at 37 degrees. For the best physiology, harvest at late exponential phase, OD 600 around 1 to 1.5, read against an MRS blank. Cultures acidify quickly in unbuffered MRS, so harvest on time rather than letting them sit in deep stationary phase.",
+      "seconds": 0
+    },
+    {
+      "id": "lre-10",
+      "title": "Harvest by centrifugation",
+      "detail": "Chill the culture on ice for 5 minutes, then centrifuge at 4000 times g for 10 minutes at 4 degrees.",
+      "seconds": 600
+    },
+    {
+      "id": "lre-11",
+      "title": "Wash the pellet twice",
+      "detail": "Pour off the supernatant, resuspend the pellet in 5 millilitres of ice-cold PBS or saline, spin at 4000 times g for 5 minutes, and repeat once for two washes in total.",
+      "seconds": 420
+    },
+    {
+      "id": "lre-12",
+      "title": "Count and normalise",
+      "detail": "Read OD 600 against a medium-only blank and plate serial dilutions on MRS agar to confirm viable counts. Build your own OD to colony forming unit curve for this strain.",
+      "seconds": 600
+    },
+    {
+      "id": "lre-13",
+      "title": "Make the glycerol stock",
+      "detail": "Mix 0.5 millilitres of fresh overnight culture with 0.5 millilitres of sterile 40 percent glycerol in MRS, giving 20 percent glycerol final, and aliquot into a labelled cryovial.",
+      "seconds": 300
+    },
+    {
+      "id": "lre-14",
+      "title": "Freeze and record",
+      "detail": "Freeze at minus 80 degrees and record the passage number. Restart from a low passage stock after about 5 serial passages. Note that DSM 17938 is the plasmid cured daughter strain of ATCC 55730, so confirm identity with 16S or species specific PCR at the start and end of long studies.",
+      "seconds": 120
+    }
+  ]
+}
