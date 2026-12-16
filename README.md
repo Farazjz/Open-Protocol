@@ -20,6 +20,13 @@ choose into your own library — no typing needed.
 | `lactobacillus-rhamnosus-gg-culture-passage.json` | Lactobacillus rhamnosus GG Culture & Passage (MRS) | 14 | ~62 min |
 | `lactobacillus-reuteri-culture-passage.json` | Lactobacillus reuteri Culture & Passage (MRS) | 14 | ~62 min |
 | `lactobacillus-crispatus-culture-passage.json` | Lactobacillus crispatus Culture & Passage (MRS + Cysteine) | 14 | ~62 min |
+| `pseudomonas-aeruginosa-culture-passage.json` | Pseudomonas aeruginosa (PAO1 / PA14) Culture & Passage (LB) - BSL-2 | 11 | ~37 min |
+| `staphylococcus-aureus-culture-passage.json` | Staphylococcus aureus (RN4220 / JE2) Culture & Passage (TSB) - BSL-2 | 13 | ~50 min |
+| `escherichia-coli-k12-culture-passage.json` | E. coli (K-12 / DH5 alpha / BL21) Culture & Passage (LB) | 14 | ~45 min |
+| `bacillus-subtilis-168-culture-passage.json` | Bacillus subtilis 168 Culture & Passage (LB) | 13 | ~60 min |
+| `streptomyces-coelicolor-culture-passage.json` | Streptomyces coelicolor Culture & Spore Maintenance (MS) | 13 | ~55 min |
+| `mycobacterium-smegmatis-culture-passage.json` | Mycobacterium smegmatis mc2 155 Culture & Passage (7H9) | 13 | ~52 min |
+| `vibrio-natriegens-culture-passage.json` | Vibrio natriegens (Vmax) Culture & Passage (BHIv2) | 13 | ~46 min |
 
 Timed durations cover the hands-on bench work only; steps that say "incubate
 overnight" or "check after 24–48 h" carry that instruction in their notes, not
