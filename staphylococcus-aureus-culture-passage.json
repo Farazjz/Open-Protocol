@@ -1,0 +1,98 @@
+{
+  "id": "staphylococcus-aureus-culture-passage",
+  "name": "Staphylococcus aureus (RN4220 / JE2) Culture & Passage (TSB) - BSL-2",
+  "materials": [
+    "Staphylococcus aureus laboratory strain, for example RN4220 for plasmid passage, or the Nebraska Transposon Mutant Library background JE2; BSL-2 human pathogen, so institutional biosafety approval is required before starting",
+    "Tryptic soy broth and tryptic soy agar, or brain heart infusion broth and agar, the preferred staphylococcal media; blood agar plates optional to check haemolysis",
+    "Antibiotics for plasmid selection if needed, for example chloramphenicol at 10 micrograms per millilitre or erythromycin at 5 to 10 micrograms per millilitre",
+    "Certified class 2 biosafety cabinet for all open-culture work",
+    "35 to 37 degree incubator with shaker at 200 to 250 rpm",
+    "Sterile inoculation loops and 100 and 1000 microlitre pipette tips",
+    "Culture tubes with loosened caps or vented flasks for aeration",
+    "Spectrophotometer for OD 600 readings against a TSB blank",
+    "Sterile PBS for washing cells",
+    "Sterile 80 percent glycerol",
+    "Cryovials and a minus 80 freezer",
+    "Disinfectant and autoclave bags for all waste, plus a lab notebook for records"
+  ],
+  "steps": [
+    {
+      "id": "sau-01",
+      "title": "Plan BSL-2 precautions",
+      "detail": "Staphylococcus aureus, including laboratory strains RN4220 and JE2, is a human pathogen handled at biosafety level 2. Open cultures only in a class 2 biosafety cabinet, wear gloves and lab coat, avoid aerosols and sharps, and keep disinfectant close. Follow institutional rules on exposure, waste and decontamination.",
+      "seconds": 300
+    },
+    {
+      "id": "sau-02",
+      "title": "Revive from the frozen stock",
+      "detail": "Streak from the frozen surface of the glycerol stock onto a tryptic soy agar or brain heart infusion agar plate, without thawing the stock. Blood agar plates also work and show haemolysis if present.",
+      "seconds": 240
+    },
+    {
+      "id": "sau-03",
+      "title": "Incubate the plate",
+      "detail": "Incubate at 35 to 37 degrees for 18 to 24 hours. Colonies are smooth, round, 1 to 2 millimetres across, and golden yellow from carotenoid pigment.",
+      "seconds": 0
+    },
+    {
+      "id": "sau-04",
+      "title": "Confirm purity",
+      "detail": "A Gram stain shows Gram positive cocci in clusters. Double check colony uniformity, and for MRSA backgrounds confirm the genotype with your standard method if the experiment requires it.",
+      "seconds": 240
+    },
+    {
+      "id": "sau-05",
+      "title": "Start the liquid culture",
+      "detail": "Pick a single colony into 5 millilitres of tryptic soy broth or brain heart infusion broth. Grow at 37 degrees with aeration, 200 to 250 rpm. Doubling time is about 20 minutes in rich medium, among the fastest of the common pathogens.",
+      "seconds": 240
+    },
+    {
+      "id": "sau-06",
+      "title": "Grow overnight",
+      "detail": "Grow 16 to 18 hours to stationary phase. Overnight staphylococcal cultures reach around 10 to the ninth colony forming units per millilitre.",
+      "seconds": 0
+    },
+    {
+      "id": "sau-07",
+      "title": "Passage 1 to 100",
+      "detail": "Dilute 50 microlitres of overnight culture into 5 millilitres of fresh tryptic soy broth. For controlled experiments, subculture to mid log phase, OD 600 of 0.3 to 0.6, which takes 2 to 3 hours at 37 degrees.",
+      "seconds": 240
+    },
+    {
+      "id": "sau-08",
+      "title": "Maintain plasmid selection",
+      "detail": "If the strain carries plasmids, keep the antibiotic in the medium, for example chloramphenicol at 10 micrograms per millilitre or erythromycin at 5 to 10. Growth without selection over several cycles leads to plasmid loss, so keep selection whenever the plasmid matters.",
+      "seconds": 240
+    },
+    {
+      "id": "sau-09",
+      "title": "Watch for colony variants",
+      "detail": "Repeated passage selects small colony variants and other mutants that grow slowly and behave differently. Restart from frozen stocks for each experiment, and restreak a fresh plate weekly rather than serially passing cultures.",
+      "seconds": 240
+    },
+    {
+      "id": "sau-10",
+      "title": "Harvest and wash if needed",
+      "detail": "Pellet at 5,000 times g for 10 minutes and wash in sterile PBS before downstream assays. Staphylococci aggregate, so vortex thoroughly for consistent counts and suspensions.",
+      "seconds": 600
+    },
+    {
+      "id": "sau-11",
+      "title": "Make the glycerol stock",
+      "detail": "Mix 0.75 millilitres of fresh overnight culture with 0.25 millilitres of sterile 80 percent glycerol for 20 percent final, or follow your lab's 15 to 25 percent convention. Vortex well.",
+      "seconds": 300
+    },
+    {
+      "id": "sau-12",
+      "title": "Freeze and record",
+      "detail": "Store at minus 80 degrees and record strain, plasmids, antibiotic markers, date and passage number in your log.",
+      "seconds": 120
+    },
+    {
+      "id": "sau-13",
+      "title": "Decontaminate and clean up",
+      "detail": "Autoclave everything that touched the culture, disinfect the cabinet, remove personal protective equipment in the correct order, and wash your hands.",
+      "seconds": 240
+    }
+  ]
+}
