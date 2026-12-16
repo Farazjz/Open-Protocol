@@ -1,0 +1,97 @@
+{
+  "id": "vibrio-natriegens-culture-passage",
+  "name": "Vibrio natriegens (Vmax) Culture & Passage (BHIv2)",
+  "materials": [
+    "Vibrio natriegens, the strain sold as Vmax, or ATCC 14048; non-pathogenic marine bacterium handled at BSL-1, and the fastest growing bacterium known, doubling in under 10 minutes",
+    "Brain heart infusion broth supplemented with v2 salts, called BHIv2: per litre add 204 millimolar sodium chloride, that is about 12 grams, 4.2 millimolar potassium chloride, about 0.3 grams, and 23 millimolar magnesium chloride hexahydrate, about 4.7 grams",
+    "LB Miller plus the same v2 salts, called LBv2, as an alternative medium",
+    "BHI or LBv2 agar plates with the same salt supplements",
+    "37 degree incubator for fastest growth, and a 30 or 32 degree incubator, or room temperature, for overnight cultures",
+    "Culture tubes and flasks with good aeration, shaker at 200 to 250 rpm",
+    "Sterile plain LB, without added salt, for washing cells before freezing",
+    "Spectrophotometer for OD 600 readings against a medium blank",
+    "Sterile 50 or 80 percent glycerol for 15 to 20 percent final stocks",
+    "Cryovials and a minus 80 freezer",
+    "Lab notebook or software for strain, plasmid, date and passage records"
+  ],
+  "steps": [
+    {
+      "id": "vna-01",
+      "title": "Appreciate the extreme growth rate",
+      "detail": "Vibrio natriegens, sold as Vmax, is a non-pathogenic marine bacterium at biosafety level 1 that doubles in under 10 minutes, the fastest known. Plan tight timing: log phase passes within a couple of hours, so stay near the bench during growth.",
+      "seconds": 240
+    },
+    {
+      "id": "vna-02",
+      "title": "Prepare salt-supplemented medium",
+      "detail": "Supplement brain heart infusion broth with v2 salts to make BHIv2: 204 millimolar sodium chloride, 4.2 millimolar potassium chloride and 23 millimolar magnesium chloride. LB Miller plus the same salts, called LBv2, also works well. Plain LB supports growth but slower.",
+      "seconds": 300
+    },
+    {
+      "id": "vna-03",
+      "title": "Revive from the frozen stock",
+      "detail": "Streak from the frozen surface of the glycerol stock onto a BHIv2 plate, or inoculate broth directly. Vmax is vigorous, so expect visible growth quickly.",
+      "seconds": 240
+    },
+    {
+      "id": "vna-04",
+      "title": "Incubate the plate",
+      "detail": "Substantial colonies form within about 6 hours at 37 degrees. Harvest young colonies rather than leaving plates for days.",
+      "seconds": 0
+    },
+    {
+      "id": "vna-05",
+      "title": "Start the liquid culture",
+      "detail": "Pick a colony into 5 millilitres of BHIv2 and shake at 37 degrees, 200 to 250 rpm. Inoculated from a frozen stock, liquid cultures reach stationary phase within about 5 to 6 hours.",
+      "seconds": 240
+    },
+    {
+      "id": "vna-06",
+      "title": "Choose the right temperature",
+      "detail": "37 degrees gives the fastest growth, ideal for short daytime cultures. For overnight growth use 30 or 32 degrees, or room temperature, so the culture does not sit overgrown in stationary phase for hours, which triggers a long lag phase in the next transfer.",
+      "seconds": 0
+    },
+    {
+      "id": "vna-07",
+      "title": "Passage very dilute",
+      "detail": "Given the doubling time under 10 minutes, passage at 1 to 1000, for example 5 microlitres into 5 millilitres of fresh BHIv2, or 1 to 100 for convenience. Log phase arrives within 1 to 2 hours at 37 degrees.",
+      "seconds": 240
+    },
+    {
+      "id": "vna-08",
+      "title": "Never store at 4 degrees",
+      "detail": "Chilling sends Vmax into a viable but non-culturable state driven by reactive oxygen species. Do not refrigerate plates or cultures. Keep working plates at room temperature for up to 2 to 3 days, and go back to the minus 80 stock for anything longer. Sodium pyruvate or catalase in the medium can rescue chilled cells.",
+      "seconds": 240
+    },
+    {
+      "id": "vna-09",
+      "title": "Monitor growth closely",
+      "detail": "Measure OD 600 at least hourly for 37 degree cultures, because log phase passes in 1 to 2 hours. For plasmid and competent cell work, harvest cells in log phase around OD 600 of 0.4 to 0.6.",
+      "seconds": 180
+    },
+    {
+      "id": "vna-10",
+      "title": "Use the right antibiotic concentrations",
+      "detail": "Vmax carries a low level natural resistance to kanamycin, so select with 200 micrograms per millilitre or you will see background colonies. Other typical working concentrations are low: ampicillin or carbenicillin at 2 to 25 micrograms per millilitre in liquid, tetracycline at 2.5, and chloramphenicol at 12.5 to 25.",
+      "seconds": 240
+    },
+    {
+      "id": "vna-11",
+      "title": "Wash before freezing",
+      "detail": "Centrifuge the culture, pour off the supernatant, and resuspend the pellet in fresh plain LB without added salt before adding glycerol. Washing greatly improves revival of frozen stocks.",
+      "seconds": 420
+    },
+    {
+      "id": "vna-12",
+      "title": "Make the glycerol stock",
+      "detail": "Mix the washed suspension with sterile glycerol to 15 to 20 percent final, aliquot into cryovials, and vortex to homogenise.",
+      "seconds": 300
+    },
+    {
+      "id": "vna-13",
+      "title": "Freeze and record",
+      "detail": "Freeze at minus 80 degrees and note strain, plasmids, date and passage number. Discard any stock that fully thaws rather than refreezing it.",
+      "seconds": 120
+    }
+  ]
+}
