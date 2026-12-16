@@ -1,0 +1,85 @@
+{
+  "id": "pseudomonas-aeruginosa-culture-passage",
+  "name": "Pseudomonas aeruginosa (PAO1 / PA14) Culture & Passage (LB) - BSL-2",
+  "materials": [
+    "Pseudomonas aeruginosa reference strain PAO1 or UCBPP-PA14, or your laboratory strain; BSL-2 opportunistic pathogen, so follow institutional biosafety rules before starting",
+    "LB broth and LB agar plates; optional Pseudomonas isolation agar to select against E. coli after conjugation, and King A agar to stimulate pyocyanin",
+    "Certified class 2 biosafety cabinet for all open-culture work",
+    "37 degree incubator with shaker at 200 rpm or a roller drum",
+    "Sterile inoculation loops or sterile applicator sticks",
+    "18 millimetre culture tubes for 3 millilitre roller cultures, or 125 millilitre flasks for 10 to 25 millilitre cultures",
+    "Spectrophotometer for OD 600 readings against an LB blank",
+    "Sterile 50 percent glycerol; 10 percent skim milk as an alternative cryoprotectant",
+    "Cryovials and a minus 80 freezer",
+    "Disinfectant, freshly prepared 10 percent bleach or 70 percent ethanol, plus autoclave bags for all waste",
+    "Lab notebook or software for strain, date and passage records"
+  ],
+  "steps": [
+    {
+      "id": "pae-01",
+      "title": "Plan BSL-2 work before you start",
+      "detail": "Pseudomonas aeruginosa is an opportunistic pathogen handled at biosafety level 2. Do all open-culture work in a certified class 2 biosafety cabinet, wear gloves and lab coat, avoid aerosols and sharps, and keep disinfectant close. Confirm your institutional exposure, waste and decontamination rules before starting.",
+      "seconds": 300
+    },
+    {
+      "id": "pae-02",
+      "title": "Revive from the frozen stock",
+      "detail": "In the cabinet, scrape a small amount of frozen culture from the stock vial without letting it thaw and streak onto an LB agar plate. Return the stock to the minus 80 freezer immediately.",
+      "seconds": 240
+    },
+    {
+      "id": "pae-03",
+      "title": "Incubate the plate",
+      "detail": "Incubate at 37 degrees for 16 to 24 hours. Colonies are large, opaque, convex and light tan, and many strains tint the agar greenish blue with pyocyanin pigment.",
+      "seconds": 0
+    },
+    {
+      "id": "pae-04",
+      "title": "Confirm the strain phenotype",
+      "detail": "PAO1 and PA14 both produce a sweet, grape-like odour on rich medium. If pigment looks weak, grow on King A agar to stimulate pyocyanin, or use Pseudomonas isolation agar when you need to select against E. coli after conjugation.",
+      "seconds": 240
+    },
+    {
+      "id": "pae-05",
+      "title": "Start the liquid culture",
+      "detail": "Pick a single colony into 3 to 5 millilitres of LB in an 18 millimetre tube, or 10 to 25 millilitres in a 125 millilitre flask. Grow at 37 degrees, 200 rpm on a shaker or on a roller drum. The doubling time is 25 to 35 minutes in LB.",
+      "seconds": 240
+    },
+    {
+      "id": "pae-06",
+      "title": "Grow overnight",
+      "detail": "Grow 16 to 24 hours to stationary phase, turbid at around 10 to the ninth colony forming units per millilitre in rich broth. In minimal media the doubling time stretches to 1 to 1.5 hours, so plan accordingly.",
+      "seconds": 0
+    },
+    {
+      "id": "pae-07",
+      "title": "Passage 1 to 100 into fresh LB",
+      "detail": "Dilute 50 microlitres into 5 millilitres of fresh LB, or use a 1 to 100 to 1 to 1000 dilution for larger flasks. Log phase, OD 600 of 0.4 to 0.8, arrives in 2 to 3 hours at 37 degrees with aeration.",
+      "seconds": 240
+    },
+    {
+      "id": "pae-08",
+      "title": "Limit serial passages",
+      "detail": "Do not chain passages. Pseudomonas accumulates mutations during serial culture that change virulence, quorum sensing and pigment phenotypes. Start each experiment from a fresh streak off the frozen stock, and restreak a working plate at least once a week.",
+      "seconds": 240
+    },
+    {
+      "id": "pae-09",
+      "title": "Prepare the glycerol stock",
+      "detail": "Add 0.6 millilitres of overnight LB culture to a cryovial containing 0.4 millilitres of sterile 50 percent glycerol, giving 20 percent final, and mix well by vortexing or repeated inversion. Some labs freeze in 10 percent skim milk instead and see better viability.",
+      "seconds": 300
+    },
+    {
+      "id": "pae-10",
+      "title": "Freeze and record",
+      "detail": "Store at minus 80 degrees. Label strain, date, passage number and any plasmids or markers, and log the stock in your records before leaving the cabinet.",
+      "seconds": 120
+    },
+    {
+      "id": "pae-11",
+      "title": "Decontaminate and clean up",
+      "detail": "Autoclave all cultures, plates and waste before disposal, wipe the cabinet down with disinfectant, remove gloves last, and wash your hands. Never pour Pseudomonas cultures down the sink without autoclaving.",
+      "seconds": 300
+    }
+  ]
+}
