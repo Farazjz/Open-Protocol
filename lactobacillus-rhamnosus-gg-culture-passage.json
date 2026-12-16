@@ -1,0 +1,103 @@
+{
+  "id": "lactobacillus-rhamnosus-gg-culture-passage",
+  "name": "Lactobacillus rhamnosus GG Culture & Passage (MRS)",
+  "materials": [
+    "L. rhamnosus GG (ATCC 53103; now Lacticaseibacillus rhamnosus GG), BSL-1, glycerol stock or fresh culture",
+    "MRS broth (de Man, Rogosa, Sharpe; ATCC Medium 416), 5 ml aliquots in tubes",
+    "MRS agar plates (15 g agar per litre)",
+    "37 C incubator; anaerobic jar with gas sachets, or static air / 5% CO2 incubator",
+    "Sterile PBS or 0.9% saline, ice-cold",
+    "Sterile 40% glycerol in MRS (gives 20% final)",
+    "Sterile inoculation loop and 100 / 1000 microlitre pipette tips",
+    "15 ml conical tubes and a cooled benchtop centrifuge",
+    "Spectrophotometer for OD 600 readings",
+    "Cryovials and a -80 C freezer",
+    "Lab notebook or software for strain, date and passage records"
+  ],
+  "steps": [
+    {
+      "id": "lgg-01",
+      "title": "Warm and prepare the medium",
+      "detail": "Warm MRS broth tubes and one MRS agar plate to 37 degrees. If you use an anaerobic chamber or jar, place the tubes inside the night before so the medium is pre-reduced. This is a biosafety level 1 strain; use standard aseptic technique on a clean bench.",
+      "seconds": 600
+    },
+    {
+      "id": "lgg-02",
+      "title": "Thaw the glycerol stock",
+      "detail": "Fetch one vial from the minus 80 freezer and thaw it quickly between your palms or in warm water, about 2 minutes. Never refreeze a thawed vial.",
+      "seconds": 120
+    },
+    {
+      "id": "lgg-03",
+      "title": "Inoculate the revival culture",
+      "detail": "Vortex the thawed stock and add 50 microlitres into 5 millilitres of MRS broth, a 1 percent inoculum. Label the tube with species, strain, date and passage number.",
+      "seconds": 180
+    },
+    {
+      "id": "lgg-04",
+      "title": "Incubate the revival culture",
+      "detail": "Incubate at 37 degrees for 16 to 24 hours until densely turbid. Anaerobic conditions are preferred, but GG is oxygen tolerant, so static air or 5 percent CO2 also works. Expect around 1 to 5 times ten to the ninth colony forming units per millilitre.",
+      "seconds": 0
+    },
+    {
+      "id": "lgg-05",
+      "title": "Check purity and streak a plate",
+      "detail": "Confirm uniform turbidity, a clean sour smell and no fungal growth. A Gram stain shows Gram positive rods. Streak an MRS agar plate for single colonies as a purity check.",
+      "seconds": 300
+    },
+    {
+      "id": "lgg-06",
+      "title": "Incubate the streak plate",
+      "detail": "Incubate the plate at 37 degrees, anaerobically or in 5 percent CO2. GG forms large creamy white colonies within 24 to 48 hours. Any unexpected colony type means restreak and re-isolate.",
+      "seconds": 0
+    },
+    {
+      "id": "lgg-07",
+      "title": "Start the working culture",
+      "detail": "Pick one well isolated colony into 5 millilitres of fresh MRS broth and incubate 16 to 24 hours at 37 degrees. This fresh culture is passage zero, your working culture.",
+      "seconds": 240
+    },
+    {
+      "id": "lgg-08",
+      "title": "Passage 1 to 100",
+      "detail": "For routine passage, inoculate 50 microlitres of overnight culture into 5 millilitres of fresh pre-warmed MRS, a 1 to 100 dilution. The same ratio scales up: 0.5 millilitres into 50, or 5 millilitres into 500.",
+      "seconds": 240
+    },
+    {
+      "id": "lgg-09",
+      "title": "Grow to late exponential",
+      "detail": "Incubate 16 to 24 hours at 37 degrees. For the most reproducible physiology, harvest or subculture at late exponential phase, OD 600 around 1 to 1.5, read against an uninoculated MRS blank. MRS acidifies below pH 4.5 within a day, so do not let cultures sit for days.",
+      "seconds": 0
+    },
+    {
+      "id": "lgg-10",
+      "title": "Harvest by centrifugation",
+      "detail": "Chill the culture on ice for 5 minutes, then centrifuge at 4000 times g for 10 minutes at 4 degrees. GG pellets reliably at this force.",
+      "seconds": 600
+    },
+    {
+      "id": "lgg-11",
+      "title": "Wash the pellet twice",
+      "detail": "Pour off the supernatant and resuspend the pellet in 5 millilitres of ice-cold PBS or saline. Spin again at 4000 times g for 5 minutes and repeat once, for two washes in total.",
+      "seconds": 420
+    },
+    {
+      "id": "lgg-12",
+      "title": "Count and normalise",
+      "detail": "Read OD 600 against a medium-only blank and plate serial dilutions on MRS agar, incubating 24 to 48 hours. Build your own OD to colony forming unit curve for this strain rather than borrowing a conversion factor.",
+      "seconds": 600
+    },
+    {
+      "id": "lgg-13",
+      "title": "Make the glycerol stock",
+      "detail": "Mix 0.5 millilitres of a fresh overnight culture with 0.5 millilitres of sterile 40 percent glycerol in MRS, giving 20 percent glycerol final. Aliquot into a labelled cryovial.",
+      "seconds": 300
+    },
+    {
+      "id": "lgg-14",
+      "title": "Freeze and record",
+      "detail": "Freeze at minus 80 degrees; snap freezing in liquid nitrogen is optional. Record the stock passage number, and restart from a low passage stock after about 5 serial passages. This protects the spa C B A pilus genes, which GG can lose during long serial culture.",
+      "seconds": 120
+    }
+  ]
+}
