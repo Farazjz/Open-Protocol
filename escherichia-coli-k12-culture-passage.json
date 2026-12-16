@@ -1,0 +1,102 @@
+{
+  "id": "escherichia-coli-k12-culture-passage",
+  "name": "E. coli (K-12 / DH5 alpha / BL21) Culture & Passage (LB)",
+  "materials": [
+    "E. coli laboratory strain, for example MG1655, DH5 alpha, TOP10 or BL21; K-12 and B derivatives are non-pathogenic and handled at BSL-1, though some institutions treat all E. coli as BSL-2, so follow local rules; clinical isolates need BSL-2 or higher",
+    "LB broth and LB agar plates, plus any antibiotic your plasmid requires, for example ampicillin at 100 micrograms per millilitre or kanamycin at 50",
+    "37 degree incubator with shaking at 200 to 250 rpm",
+    "Sterile inoculation loop or sterile toothpicks, and 100 and 1000 microlitre pipette tips",
+    "Culture tubes or flasks at least 5 times the culture volume, for example 5 millilitres of broth in a 25 millilitre flask, so the culture stays aerobic",
+    "Spectrophotometer and cuvettes or a plate reader for OD 600 readings",
+    "Sterile 80 percent glycerol",
+    "Cryovials and a minus 80 freezer",
+    "Bunsen burner, or a laminar flow hood, for aseptic work",
+    "Lab notebook or software for strain, plasmid, date and passage records"
+  ],
+  "steps": [
+    {
+      "id": "eco-01",
+      "title": "Prepare LB medium and work aseptically",
+      "detail": "Use fresh LB broth and LB agar plates, with antibiotic added after autoclaving if the strain carries a plasmid. Work near a lit bunsen burner or in a laminar flow hood and keep tubes open for the shortest time possible.",
+      "seconds": 300
+    },
+    {
+      "id": "eco-02",
+      "title": "Revive from the glycerol stock",
+      "detail": "Fetch the glycerol stock from the minus 80 freezer, scrape a few ice crystals or a small sample from the frozen surface with a sterile loop or tip, and streak it onto an LB plate. Keep the vial frozen the whole time. Never refreeze a thawed vial.",
+      "seconds": 180
+    },
+    {
+      "id": "eco-03",
+      "title": "Incubate the streak plate",
+      "detail": "Incubate the plate upside down at 37 degrees for 12 to 18 hours. Expect round, smooth, cream coloured colonies 1 to 2 millimetres across.",
+      "seconds": 0
+    },
+    {
+      "id": "eco-04",
+      "title": "Check the plate for purity",
+      "detail": "Confirm all colonies look identical and are well isolated. For plasmid strains, confirm growth on the selective plate you used. Odd colony types mean restreak from the frozen stock before continuing.",
+      "seconds": 180
+    },
+    {
+      "id": "eco-05",
+      "title": "Start the overnight culture",
+      "detail": "Pick one well isolated colony into 5 millilitres of LB, with antibiotic if the strain carries one. This culture from a single colony is passage zero. Label strain, plasmid, date and passage number.",
+      "seconds": 180
+    },
+    {
+      "id": "eco-06",
+      "title": "Grow the overnight culture",
+      "detail": "Shake at 37 degrees, 200 to 250 rpm, for 12 to 18 hours. The culture reaches stationary phase turbid, with an OD 600 around 1 to 2, roughly 10 to the ninth cells per millilitre.",
+      "seconds": 0
+    },
+    {
+      "id": "eco-07",
+      "title": "Passage 1 to 100 into fresh medium",
+      "detail": "Dilute the overnight culture 1 to 100, that is 50 microlitres into 5 millilitres of fresh LB, or 0.5 millilitres into 50 millilitres. Use pre-warmed medium to shorten the lag phase, and record the new passage number.",
+      "seconds": 180
+    },
+    {
+      "id": "eco-08",
+      "title": "Grow to mid log phase",
+      "detail": "Shake at 37 degrees. E. coli doubles about every 20 minutes in LB, so mid log phase, OD 600 of 0.4 to 0.6, arrives in roughly 2 to 3 hours. Harvest cells at this stage for competent cell preparation or protein induction.",
+      "seconds": 0
+    },
+    {
+      "id": "eco-09",
+      "title": "Monitor OD 600",
+      "detail": "Read OD 600 against an LB-only blank. On a standard spectrophotometer OD 1.0 is roughly 8 times 10 to the eighth cells per millilitre, but the exact number depends on the instrument, so build your own OD to colony forming unit curve for quantitative work.",
+      "seconds": 180
+    },
+    {
+      "id": "eco-10",
+      "title": "Limit serial passages",
+      "detail": "Keep serial passaging to about 5 rounds, then restart from the frozen stock. Long serial culture accumulates mutations and can lose plasmids, and expression phenotypes drift. Record the passage number at every subculture.",
+      "seconds": 240
+    },
+    {
+      "id": "eco-11",
+      "title": "Confirm purity by streak or Gram stain",
+      "detail": "If anything looks unusual, streak a fresh plate and check for uniform colonies, or Gram stain a smear: E. coli are Gram negative rods. Do this before any downstream experiment that depends on strain identity.",
+      "seconds": 240
+    },
+    {
+      "id": "eco-12",
+      "title": "Harvest and wash if needed",
+      "detail": "For downstream work, pellet the culture at 4,000 to 6,000 times g for 10 minutes at 4 degrees, pour off the supernatant, and resuspend the pellet in sterile PBS or saline. Wash twice if the assay requires it.",
+      "seconds": 600
+    },
+    {
+      "id": "eco-13",
+      "title": "Make the glycerol stock",
+      "detail": "Mix fresh log phase or overnight culture with sterile 80 percent glycerol to a final 15 to 25 percent, for example 850 microlitres of culture plus 150 microlitres of glycerol. Vortex to homogenise.",
+      "seconds": 300
+    },
+    {
+      "id": "eco-14",
+      "title": "Freeze and record",
+      "detail": "Store at minus 80 degrees, where glycerol stocks stay viable for years. Never spend the last vial of a strain, and discard any stock that has fully thawed. Record strain, plasmid, date and passage number in your log.",
+      "seconds": 120
+    }
+  ]
+}
