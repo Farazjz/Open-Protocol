@@ -1,0 +1,98 @@
+{
+  "id": "bacillus-subtilis-168-culture-passage",
+  "name": "Bacillus subtilis 168 Culture & Passage (LB)",
+  "materials": [
+    "Bacillus subtilis subsp. subtilis strain 168 or a derivative such as PY79 or 36110 derived domestic strains; BSL-1, a well characterised non-pathogenic Gram positive model; note that 168 is a tryptophan auxotroph, so add tryptophan if you use defined medium",
+    "LB broth and LB agar plates",
+    "Difco sporulation medium, or another sporulation medium, if you want spores",
+    "37 degree incubator with shaking at 200 to 300 rpm",
+    "Culture flasks at least 5 times the culture volume, because B. subtilis needs strong aeration",
+    "Sterile inoculation loops and 100 and 1000 microlitre pipette tips",
+    "Spectrophotometer for OD 600 readings against an LB blank",
+    "Sterile water or PBS for washing spores and cells",
+    "Sterile 80 percent glycerol",
+    "80 degree heat block or water bath for spore selection, with an ice bucket",
+    "Cryovials and a minus 80 freezer",
+    "Lab notebook or software for strain, date and passage records"
+  ],
+  "steps": [
+    {
+      "id": "bsu-01",
+      "title": "Prepare LB medium and plan the workflow",
+      "detail": "Use fresh LB broth and plates, and a flask at least 5 times the culture volume, for example 5 millilitres of broth in a 25 millilitre flask, because B. subtilis grows best with vigorous aeration. Prepare sporulation medium too if you plan to make spores.",
+      "seconds": 300
+    },
+    {
+      "id": "bsu-02",
+      "title": "Revive from the frozen stock",
+      "detail": "Scrape a small amount of frozen culture from the glycerol stock without thawing the vial and streak onto an LB agar plate.",
+      "seconds": 180
+    },
+    {
+      "id": "bsu-03",
+      "title": "Incubate the streak plate",
+      "detail": "Incubate at 37 degrees for 12 to 16 hours. Colonies are cream to off white, flat and spreading, with irregular wavy edges.",
+      "seconds": 0
+    },
+    {
+      "id": "bsu-04",
+      "title": "Confirm colony morphology",
+      "detail": "Check all colonies share the flat, irregular morphology typical of 168. On a Gram stain expect Gram positive rods, often in chains, with endospores appearing in older cultures. Restreak from frozen if the plate looks mixed.",
+      "seconds": 240
+    },
+    {
+      "id": "bsu-05",
+      "title": "Start the working culture",
+      "detail": "Pick one well isolated colony into 5 millilitres of LB and shake at 37 degrees, 200 to 250 rpm. The doubling time is about 30 minutes in well aerated LB, so plan growth checks every hour.",
+      "seconds": 180
+    },
+    {
+      "id": "bsu-06",
+      "title": "Grow to mid log phase",
+      "detail": "Grow to OD 600 of 0.4 to 0.8, typically 3 to 4 hours from a 1 to 100 dilution. Mid log cells are the healthiest stage for passaging, competence work or cryopreservation.",
+      "seconds": 0
+    },
+    {
+      "id": "bsu-07",
+      "title": "Passage 1 to 100",
+      "detail": "Dilute 50 microlitres of log phase culture into 5 millilitres of fresh pre-warmed LB, or scale the same 1 to 100 ratio up for flasks. Label the new passage number.",
+      "seconds": 240
+    },
+    {
+      "id": "bsu-08",
+      "title": "Keep serial passages short",
+      "detail": "Restart from a frozen or spore stock after about 5 serial passages. Repeated passage changes growth, competence and sporulation behaviour, and reproducibility experiments value low passage numbers.",
+      "seconds": 240
+    },
+    {
+      "id": "bsu-09",
+      "title": "Optional sporulation culture",
+      "detail": "To make spores, inoculate Difco sporulation medium 1 to 100 from a mid log LB culture and incubate at 37 degrees with shaking. Most cells form heat resistant spores within 48 to 72 hours.",
+      "seconds": 0
+    },
+    {
+      "id": "bsu-10",
+      "title": "Optional heat selection of spores",
+      "detail": "Heat the sporulated culture at 80 degrees for 20 minutes to kill vegetative cells, then cool immediately in ice water. The surviving heat resistant spores can be washed and stored for years.",
+      "seconds": 1200
+    },
+    {
+      "id": "bsu-11",
+      "title": "Wash spores or cells",
+      "detail": "Centrifuge at 5,000 to 8,000 times g for 10 minutes, discard the supernatant, resuspend in sterile water or PBS, and repeat once. Purified spore suspensions in water are stable for years.",
+      "seconds": 600
+    },
+    {
+      "id": "bsu-12",
+      "title": "Make the glycerol stock",
+      "detail": "For vegetative stocks, mix fresh log phase culture with sterile 80 percent glycerol, for example 750 microlitres of culture plus 250 microlitres of glycerol solution for 20 percent final. Vortex well.",
+      "seconds": 300
+    },
+    {
+      "id": "bsu-13",
+      "title": "Freeze and record",
+      "detail": "Store glycerol stocks and washed spore suspensions at minus 80 degrees. Vegetative stocks last for years and spores even longer. Record strain, date, passage number and whether it is a spore or vegetative stock.",
+      "seconds": 120
+    }
+  ]
+}
